@@ -1,0 +1,9 @@
+playwright
+python-docx
+pandas
+matplotlib
+# sentence-transformers is disabled
+# scipy is disabled
+beautifulsoup4
+requests
+pyperclip

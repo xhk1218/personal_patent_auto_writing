@@ -1,0 +1,55 @@
+# .gitignore - 排除不需要提交到版本控制的文件与目录
+# 由 Copilot 添加，包含浏览器会话、临时文件、虚拟环境与常见缓存
+
+# Python 缓存与字节码
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+.venv/
+.Python
+
+# 编辑器/IDE
+.vscode/
+.idea/
+*.sublime-workspace
+
+# macOS
+.DS_Store
+Thumbs.db
+
+# Playwright 浏览器用户数据（包含敏感/大量个人信息）
+browser_context/
+
+# 程序生成的临时与输出（按用户要求可忽略）
+temp_file/
+专利结果/
+专利模版/
+
+# 日志与临时文件
+*.log
+*.tmp
+
+# 构建/打包
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# 测试缓存
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 本地配置与密钥
+.env
+secrets.env
+*.pem
+
+# 数据库文件
+*.sqlite3
+*.db
